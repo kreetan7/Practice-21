@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quote Generator</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    }
+
+    .box {
+      width: 320px;
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    p {
+      color: #555;
+      font-size: 18px;
+      min-height: 60px;
+    }
+
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 10px;
+      background: #2d6cdf;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1f57b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Quote Generator</h1>
+    <p id="quote">Click the button to see a quote.</p>
+    <button onclick="showQuote()">New Quote</button>
+  </div>
+
+  <script>
+    const quotes = [
+      "Believe in yourself.",
+      "Practice makes progress.",
+      "Small steps every day.",
+      "Stay positive and work hard.",
+      "Dream big and start now."
+    ];
+
+    function showQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quote").textContent = quotes[randomIndex];
+    }
+  </script>
+</body>
+</html>
